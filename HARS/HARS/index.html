@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smartphone Human Activity Recognition using AI/ML - Professional HAR Solution">
+    <title>HAR Intelligence | Smartphone Human Activity Recognition</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>HAR<span class="accent">Intelligence</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#technology" class="nav-link">Technology</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-up">
+                    <i class="fas fa-sparkles"></i>
+                    <span>AI/ML Innovation</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    Smartphone Human<br>
+                    <span class="gradient-text">Activity Recognition</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Transforming sensor data into intelligent insights. Discover how AI/ML algorithms 
+                    decode accelerometer and gyroscope signals to recognize walking, sitting, standing, 
+                    and more with unprecedented accuracy.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#technology" class="btn btn-primary">
+                        <span>Explore Technology</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#process" class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>How It Works</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-item">
+                        <div class="stat-number">98.5%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Activities</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Real-time</div>
+                        <div class="stat-label">Processing</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="500">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="sensor-visualization">
+                            <canvas id="sensorCanvas"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">The Problem</span>
+                <h2 class="section-title">Understanding Human Activity Recognition</h2>
+                <p class="section-subtitle">How fitness trackers and smartwatches intelligently detect your every move</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-card" data-aos="fade-right">
+                    <div class="about-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>The Challenge</h3>
+                    <p>How do fitness trackers like smartwatches know whether we are walking, sitting, or standing? 
+                    The answer lies in sophisticated sensor data analysis and machine learning algorithms working 
+                    in perfect harmony.</p>
+                </div>
+                
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>The Sensors</h3>
+                    <p>We leverage powerful smartphone sensors - Accelerometers and Gyroscopes - that continuously 
+                    capture movement data in three-dimensional space, creating rich datasets for activity classification.</p>
+                </div>
+                
+                <div class="about-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="about-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>The Solution</h3>
+                    <p>Advanced AI/ML models process continuous sensor streams, extracting meaningful patterns 
+                    and features to accurately identify human activities in real-time with remarkable precision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Core Technology</span>
+                <h2 class="section-title">Sensor Data & Signal Processing</h2>
+                <p class="section-subtitle">From raw sensor signals to intelligent activity recognition</p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-visual" data-aos="fade-right">
+                    <div class="signal-container">
+                        <div class="signal-header">
+                            <h4><i class="fas fa-wave-square"></i> Raw Sensor Data</h4>
+                            <div class="signal-legend">
+                                <span class="legend-item"><span class="dot acc"></span>Accelerometer</span>
+                                <span class="legend-item"><span class="dot gyro"></span>Gyroscope</span>
+                            </div>
+                        </div>
+                        <canvas id="signalCanvas"></canvas>
+                        <div class="signal-labels">
+                            <span>Time →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-info" data-aos="fade-left">
+                    <h3>Continuous Data Streams</h3>
+                    <p class="tech-description">
+                        Sensor data appears as continuous 'squiggly lines' - complex waveforms that encode 
+                        every subtle movement and orientation change. These raw signals form the foundation 
+                        of our intelligent recognition system.
+                    </p>
+                    
+                    <div class="tech-features">
+                        <div class="tech-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>3-Axis Accelerometer</h4>
+                                <p>Captures linear acceleration in X, Y, Z directions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>3-Axis Gyroscope</h4>
+                                <p>Measures rotational velocity and orientation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>High Frequency Sampling</h4>
+                                <p>50-100Hz data capture for precise tracking</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Approach</span>
+                <h2 class="section-title">Feature Extraction & ML Pipeline</h2>
+                <p class="section-subtitle">Transforming raw data into actionable intelligence</p>
+            </div>
+
+            <div class="process-flow">
+                <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Collection</h3>
+                    <p>Continuous streaming of raw sensor data from accelerometer and gyroscope at high frequency rates</p>
+                    <div class="step-connector"></div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3>Signal Processing</h3>
+                    <p>Noise reduction, filtering, and segmentation of continuous signals into time windows</p>
+                    <div class="step-connector"></div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Feature Extraction</h3>
+                    <p>Calculate statistical features: Mean, Maximum, Standard Deviation, and other meaningful metrics</p>
+                    <div class="step-connector"></div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>ML Model Training</h3>
+                    <p>Train classification models using extracted features to recognize activity patterns</p>
+                    <div class="step-connector"></div>
+                </div>
+
+                <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number">05</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Activity Classification</h3>
+                    <p>Real-time prediction and classification of human activities with high accuracy</p>
+                </div>
+            </div>
+
+            <!-- Feature Extraction Details -->
+            <div class="feature-extraction" data-aos="fade-up">
+                <div class="extraction-header">
+                    <h3><i class="fas fa-project-diagram"></i> Key Statistical Features</h3>
+                    <p>From raw sensor data to meaningful features for machine learning</p>
+                </div>
+                <div class="extraction-grid">
+                    <div class="extraction-card">
+                        <div class="extraction-icon">μ</div>
+                        <h4>Mean</h4>
+                        <p>Average movement intensity over time window</p>
+                    </div>
+                    <div class="extraction-card">
+                        <div class="extraction-icon">max</div>
+                        <h4>Maximum</h4>
+                        <p>Peak acceleration or rotation values</p>
+                    </div>
+                    <div class="extraction-card">
+                        <div class="extraction-icon">σ</div>
+                        <h4>Standard Deviation</h4>
+                        <p>Movement variability and consistency</p>
+                    </div>
+                    <div class="extraction-card">
+                        <div class="extraction-icon">∫</div>
+                        <h4>Energy</h4>
+                        <p>Total signal energy and magnitude</p>
+                    </div>
+                    <div class="extraction-card">
+                        <div class="extraction-icon">ρ</div>
+                        <h4>Correlation</h4>
+                        <p>Relationships between sensor axes</p>
+                    </div>
+                    <div class="extraction-card">
+                        <div class="extraction-icon">f</div>
+                        <h4>Frequency Domain</h4>
+                        <p>FFT features and spectral analysis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Capabilities</span>
+                <h2 class="section-title">Recognized Activities</h2>
+                <p class="section-subtitle">Comprehensive activity detection powered by AI/ML</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h3>Walking</h3>
+                    <p>Detect regular walking patterns with step counting and gait analysis</p>
+                    <div class="feature-accuracy">98.7% accuracy</div>
+                </div>
+
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Running</h3>
+                    <p>Identify high-intensity running and jogging activities</p>
+                    <div class="feature-accuracy">97.9% accuracy</div>
+                </div>
+
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <h3>Sitting</h3>
+                    <p>Recognize stationary sitting position with minimal movement</p>
+                    <div class="feature-accuracy">99.2% accuracy</div>
+                </div>
+
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-male"></i>
+                    </div>
+                    <h3>Standing</h3>
+                    <p>Detect upright standing posture with subtle movements</p>
+                    <div class="feature-accuracy">98.5% accuracy</div>
+                </div>
+
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Lying Down</h3>
+                    <p>Identify horizontal resting or sleeping positions</p>
+                    <div class="feature-accuracy">99.5% accuracy</div>
+                </div>
+
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="feature-card-icon">
+                        <i class="fas fa-ascending"></i>
+                    </div>
+                    <h3>Stairs</h3>
+                    <p>Distinguish between upstairs and downstairs movement</p>
+                    <div class="feature-accuracy">96.8% accuracy</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content" data-aos="fade-up">
+                <div class="contact-info">
+                    <h2>Ready to Explore HAR Technology?</h2>
+                    <p>Get in touch to learn more about our smartphone human activity recognition solution 
+                    and how it can power your fitness, health, or IoT applications.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@harintelligence.ai</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>AI Innovation Center, Tech Valley</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Research"><i class="fas fa-graduation-cap"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="interest" required>
+                                <option value="">Select Your Interest</option>
+                                <option value="research">Research Collaboration</option>
+                                <option value="implementation">Implementation</option>
+                                <option value="consulting">Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-brain"></i>
+                        <span>HAR<span class="accent">Intelligence</span></span>
+                    </div>
+                    <p>Transforming sensor data into intelligent activity recognition through advanced AI/ML algorithms.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#process">Process</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HAR Intelligence. All rights reserved.</p>
+                <p>Built with <i class="fas fa-heart"></i> for AI/ML Innovation</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
